@@ -1,0 +1,13 @@
+[package]
+name = "soundboard"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.18.2"
+symphonia = "0.6.1"
+rubato = "5.1.0"
+fundsp = "0.23.0"
+ringbuf = "0.4"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"

@@ -1,0 +1,6 @@
+# Device names are matched as case-insensitive substrings of the device description.
+input_device = "EarPods"
+output_device = "CABLE Input"
+
+# Linear input gain: 1.0 is unchanged, 0.5 is half volume, 2.0 is double.
+input_volume = 1.0
