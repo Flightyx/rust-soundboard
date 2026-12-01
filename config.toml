@@ -4,3 +4,7 @@ output_device = "CABLE Input"
 
 # Linear input gain: 1.0 is unchanged, 0.5 is half volume, 2.0 is double.
 input_volume = 1.0
+
+[[songs]]
+file = "deg-deg-sussy.mp3"
+shortcut = "CTRL+O"
